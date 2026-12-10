@@ -3,20 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LaRoche Drums | Private Drum Lessons in Plantsville & Southington, CT</title>
-  <meta name="description" content="Private drum lessons in Plantsville, Southington, and Plainville, CT with Matt LaRoche. Beginner-friendly instruction for kids, teens, and adults." />
+  <title>LaRoche Drums — Plantsville, CT</title>
+  <meta name="description" content="Private drum lessons in Plantsville, Southington, and Plainville, CT with Matt LaRoche." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;0,700;1,400&family=Special+Elite&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #0f1115;
-      --surface: #171a21;
-      --surface-alt: #1f242e;
-      --text: #f3f4f6;
-      --muted: #9ca3af;
-      --accent: #f59e0b;
-      --accent-hover: #fbbf24;
-      --border: #2a303c;
-      --radius: 12px;
-      --max-width: 960px;
+      --paper: #fbfaf6;
+      --ink: #1b241e;
+      --muted: #525e56;
+      --green: #235937;
+      --green-light: #e5efe8;
+      --rule: #d5ddd7;
     }
 
     * {
@@ -25,543 +24,278 @@
       padding: 0;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
-
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: 'IBM Plex Mono', monospace;
+      line-height: 1.65;
+      padding: 2rem 1.25rem 4rem;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: 100%;
-      max-width: var(--max-width);
+    .sheet {
+      max-width: 720px;
       margin: 0 auto;
-      padding: 0 1.25rem;
     }
 
-    /* Navigation */
+    /* Top Masthead */
     header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(15, 17, 21, 0.9);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav {
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      height: 68px;
-    }
-
-    .brand {
-      font-size: 1.25rem;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
-
-    .brand span {
-      color: var(--accent);
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 1.5rem;
-      font-size: 0.95rem;
-      color: var(--muted);
-    }
-
-    .nav-links a:hover {
-      color: var(--text);
-    }
-
-    /* Hero */
-    .hero {
-      padding: 5rem 0 4rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .badge {
-      display: inline-block;
-      background: rgba(245, 158, 11, 0.14);
-      color: var(--accent);
-      border: 1px solid rgba(245, 158, 11, 0.35);
-      padding: 0.3rem 0.75rem;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 1.25rem;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.1rem, 5vw, 3.25rem);
-      line-height: 1.15;
-      font-weight: 800;
-      margin-bottom: 1rem;
-      max-width: 720px;
-    }
-
-    .hero p {
-      font-size: 1.125rem;
-      color: var(--muted);
-      max-width: 620px;
-      margin-bottom: 2rem;
-    }
-
-    .hero-actions {
-      display: flex;
+      align-items: baseline;
+      border-bottom: 2px dashed var(--ink);
+      padding-bottom: 0.75rem;
+      margin-bottom: 2.5rem;
       flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .logo {
+      font-family: 'Special Elite', cursive;
+      font-size: 1.65rem;
+      letter-spacing: 0.01em;
+    }
+
+    .logo span {
+      color: var(--green);
+      text-decoration: underline;
+      text-decoration-style: wavy;
+      text-underline-offset: 4px;
+    }
+
+    .meta {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    /* Intro & Photo Split */
+    .intro {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.25rem;
+      align-items: center;
+      margin-bottom: 3rem;
+    }
+
+    h1 {
+      font-family: 'Special Elite', cursive;
+      font-size: clamp(2rem, 4.8vw, 2.55rem);
+      line-height: 1.2;
+      font-weight: normal;
+      margin-bottom: 1.15rem;
+      color: var(--ink);
+    }
+
+    h1 em {
+      color: var(--green);
+      font-style: normal;
+      text-decoration: underline;
+      text-decoration-style: wavy;
+      text-underline-offset: 5px;
+    }
+
+    .lead {
+      font-size: 0.96rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .lead strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    /* Photo Frame */
+    .photo-frame {
+      background: var(--green-light);
+      border: 1.5px dashed var(--ink);
+      padding: 0.65rem;
+      transform: rotate(1.2deg);
+      box-shadow: 6px 6px 0px var(--green);
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+    }
+
+    .caption {
+      font-family: 'Special Elite', cursive;
+      font-size: 0.85rem;
+      color: var(--ink);
+      margin-top: 0.55rem;
+      text-align: right;
+    }
+
+    /* Editorial Details List */
+    .details {
+      border-top: 1.5px dashed var(--ink);
+      border-bottom: 1.5px dashed var(--ink);
+      padding: 2rem 0;
+      margin-bottom: 2.75rem;
+    }
+
+    .detail-row {
+      display: grid;
+      grid-template-columns: 145px 1fr;
       gap: 1rem;
+      padding: 1rem 0;
+      border-bottom: 1px dashed var(--rule);
+    }
+
+    .detail-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .detail-row:first-child {
+      padding-top: 0;
+    }
+
+    .detail-label {
+      font-family: 'Special Elite', cursive;
+      font-size: 1.05rem;
+      color: var(--green);
+      padding-top: 0.1rem;
+    }
+
+    .detail-text {
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+
+    .detail-text strong {
+      font-weight: 700;
+      color: var(--green);
+    }
+
+    /* Contact Area */
+    .cta-area {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .cta-area h2 {
+      font-family: 'Special Elite', cursive;
+      font-size: 1.55rem;
+      font-weight: normal;
+      line-height: 1.3;
     }
 
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 0.8rem 1.4rem;
-      border-radius: 8px;
-      font-weight: 700;
-      font-size: 0.95rem;
-      transition: transform 0.15s ease, background-color 0.15s ease;
-      cursor: pointer;
-      border: none;
+      display: inline-block;
+      background: var(--green);
+      color: var(--paper);
+      text-decoration: none;
+      font-family: 'Special Elite', cursive;
+      font-size: 1.05rem;
+      padding: 0.85rem 1.55rem;
+      border: 1.5px dashed var(--ink);
+      box-shadow: 4px 4px 0px var(--ink);
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
     }
 
     .btn:hover {
-      transform: translateY(-1px);
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0px var(--ink);
     }
 
-    .btn-primary {
-      background: var(--accent);
-      color: #111827;
-    }
-
-    .btn-primary:hover {
-      background: var(--accent-hover);
-    }
-
-    .btn-secondary {
-      background: var(--surface);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-
-    .btn-secondary:hover {
-      background: var(--surface-alt);
-    }
-
-    /* Sections */
-    section {
-      padding: 4rem 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .section-title {
-      font-size: 1.75rem;
-      font-weight: 800;
-      margin-bottom: 0.5rem;
-    }
-
-    .section-subtitle {
+    .email-note {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.84rem;
       color: var(--muted);
-      margin-bottom: 2.25rem;
-      max-width: 620px;
-    }
-
-    /* Grid Cards */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.25rem;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.5rem;
-    }
-
-    .card h3 {
-      font-size: 1.15rem;
-      margin-bottom: 0.5rem;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    /* Pricing */
-    .price-tag {
-      font-size: 2.25rem;
-      font-weight: 800;
-      color: var(--accent);
-      margin: 0.5rem 0;
-    }
-
-    .price-tag span {
-      font-size: 0.95rem;
-      font-weight: 500;
-      color: var(--muted);
-    }
-
-    .feature-list {
-      list-style: none;
-      margin-top: 1rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.55rem;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .feature-list li::before {
-      content: "✓ ";
-      color: var(--accent);
-      font-weight: 700;
-    }
-
-    .intro-banner {
-      margin-top: 1.5rem;
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--accent);
-      border-radius: var(--radius);
-      padding: 1.25rem 1.5rem;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-    }
-
-    /* About */
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.3fr 1fr;
-      gap: 2rem;
-      align-items: start;
-    }
-
-    .tag-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-top: 1.25rem;
-    }
-
-    .tag {
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      padding: 0.3rem 0.7rem;
-      border-radius: 6px;
-      font-size: 0.85rem;
-      color: var(--text);
-    }
-
-    /* Contact Form */
-    .contact-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 2rem;
-    }
-
-    .form-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1rem;
-      margin-bottom: 1rem;
-    }
-
-    .form-group {
-      display: flex;
-      flex-direction: column;
-      gap: 0.4rem;
-      margin-bottom: 1rem;
-    }
-
-    label {
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--text);
-    }
-
-    input, select, textarea {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.75rem;
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.95rem;
-    }
-
-    input:focus, select:focus, textarea:focus {
-      outline: none;
-      border-color: var(--accent);
     }
 
     footer {
-      padding: 2.5rem 0;
-      text-align: center;
+      margin-top: 4rem;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.78rem;
       color: var(--muted);
-      font-size: 0.9rem;
     }
 
-    @media (max-width: 720px) {
-      .nav-links {
-        display: none;
-      }
-      .about-grid, .form-grid {
+    @media (max-width: 640px) {
+      .intro {
         grid-template-columns: 1fr;
       }
-      .hero {
-        padding: 3.5rem 0 3rem;
+      .photo-frame {
+        max-width: 320px;
+        transform: none;
+      }
+      .detail-row {
+        grid-template-columns: 1fr;
+        gap: 0.3rem;
       }
     }
   </style>
 </head>
 <body>
 
-  <header>
-    <div class="container nav">
-      <a href="#" class="brand">LaRoche <span>Drums</span></a>
-      <nav class="nav-links">
-        <a href="#lessons">Lessons</a>
-        <a href="#rates">Rates</a>
-        <a href="#about">About Matt</a>
-        <a href="#contact">Book Intro</a>
-      </nav>
-    </div>
-  </header>
+  <div class="sheet">
+    <header>
+      <div class="logo">LaRoche <span>Drums</span></div>
+      <div class="meta">Plantsville, CT • Est. 2026</div>
+    </header>
 
-  <main>
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container">
-        <div class="badge">Plantsville • Southington • Plainville, CT</div>
-        <h1>Fun, practical drum lessons that get you playing real songs fast.</h1>
-        <p>
-          Private 1-on-1 instruction with Matt LaRoche—a recent CCSU grad with 10+ years behind the kit. Designed for kids, teens, and adult beginners ready to build solid timing, stick control, and confidence.
-        </p>
-        <div class="hero-actions">
-          <a href="#contact" class="btn btn-primary">Book a Free 20-Min Intro</a>
-          <a href="#rates" class="btn btn-secondary">View Lesson Rates</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- What You'll Learn -->
-    <section id="lessons">
-      <div class="container">
-        <h2 class="section-title">How Lessons Work</h2>
-        <p class="section-subtitle">
-          Structured enough to build real technique, relaxed enough to stay fun every week. No full drum kit required to get started.
-        </p>
-
-        <div class="grid-3">
-          <div class="card">
-            <h3>1. Rhythm & Stick Control</h3>
-            <p>
-              Learn proper grip, posture, counting, and essential rudiments so your hands and feet stay relaxed, balanced, and locked into the beat.
-            </p>
-          </div>
-          <div class="card">
-            <h3>2. Grooves & Fills</h3>
-            <p>
-              Build a library of rock, punk, indie, and groove patterns—and learn how to transition smoothly around the kit without losing time.
-            </p>
-          </div>
-          <div class="card">
-            <h3>3. Real Songs Right Away</h3>
-            <p>
-              Every lesson includes playing along to songs you actually enjoy, breaking down real drum parts into manageable steps you can practice at home.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Rates & Location -->
-    <section id="rates">
-      <div class="container">
-        <h2 class="section-title">Simple, Affordable Rates</h2>
-        <p class="section-subtitle">
-          Weeknight spots available after 4:30 PM. Parents are always welcome to sit in during lessons.
-        </p>
-
-        <div class="grid-2">
-          <div class="card">
-            <h3>30-Minute Weekly Lesson</h3>
-            <div class="price-tag">$25 <span>/ session</span></div>
-            <p>Ideal for younger students and brand-new beginners building weekly momentum.</p>
-            <ul class="feature-list">
-              <li>Focused 1-on-1 instruction</li>
-              <li>Custom weekly practice goals</li>
-              <li>Only sticks & a practice pad needed to start</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <h3>45-Minute Weekly Lesson</h3>
-            <div class="price-tag">$35 <span>/ session</span></div>
-            <p>Extra time for full song breakdowns, kit coordination, and deeper groove work.</p>
-            <ul class="feature-list">
-              <li>More time playing full tracks</li>
-              <li>Expanded fill & independence exercises</li>
-              <li>Great for teens and motivated beginners</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="intro-banner">
-          <div>
-            <strong>Free 20-Minute Intro Session</strong>
-            <p style="color: var(--muted); font-size: 0.95rem;">
-              Meet first, test out the setup, and talk about your favorite music—zero commitment.
-            </p>
-          </div>
-          <a href="#contact" class="btn btn-primary">Claim a Spot</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- About -->
-    <section id="about">
-      <div class="container about-grid">
+    <main>
+      <section class="intro">
         <div>
-          <h2 class="section-title">About Matt LaRoche</h2>
-          <p style="color: var(--muted); margin-bottom: 1rem;">
-            Based out of Plantsville, CT, I’ve been playing drums for over 10 years and recently graduated from Central Connecticut State University (CCSU). Alongside teaching, I play drums in the local Connecticut rock/punk band <strong>Braintree</strong> (50,000+ streams on Spotify).
+          <h1>Learn drums by playing <em>real songs</em> from day one.</h1>
+          <p class="lead">
+            I’m Matt LaRoche—a recent CCSU grad with 10+ years behind the kit and drummer for the local CT band <strong>Braintree</strong> (50k+ Spotify streams). I teach relaxed, practical 1-on-1 lessons for kids, teens, and adult beginners.
           </p>
-          <p style="color: var(--muted);">
-            My teaching style is encouraging, relatable, and straightforward—helping beginners skip the frustration and experience how rewarding it feels to lock into a groove with real music.
-          </p>
-          <div class="tag-row">
-            <span class="tag">Rock & Punk</span>
-            <span class="tag">Indie</span>
-            <span class="tag">Jazz</span>
-            <span class="tag">Marching</span>
-            <span class="tag">10+ Years Experience</span>
+        </div>
+
+        <div class="photo-frame">
+          <img src="images/imageofme.jpeg" alt="Matt LaRoche playing drums" />
+          <div class="caption">Matt LaRoche — Plantsville, CT</div>
+        </div>
+      </section>
+
+      <section class="details">
+        <div class="detail-row">
+          <div class="detail-label">The Vibe</div>
+          <div class="detail-text">
+            Rooted in <strong>rock &amp; punk</strong> with experience in indie, jazz, and marching. We focus on stick control, timing, and grooves you can actually use—no full drum set needed to start, just sticks and a practice pad.
           </div>
         </div>
 
-        <div class="card">
-          <h3>Location Options</h3>
-          <p style="margin-bottom: 1rem;">
-            <strong>Plantsville Home Studio:</strong><br />
-            Practice on a quiet, responsive electronic kit setup in Plantsville, CT.
-          </p>
-          <p>
-            <strong>In-Home Lessons:</strong><br />
-            Available in Southington, Plantsville, and nearby Plainville on your own kit or practice pad.
-          </p>
+        <div class="detail-row">
+          <div class="detail-label">Rates</div>
+          <div class="detail-text">
+            <strong>$25</strong> for 30 mins &nbsp;/&nbsp; <strong>$35</strong> for 45 mins.<br />
+            First <strong>20-minute intro session is free</strong> to meet and make sure it’s a good fit.
+          </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Contact -->
-    <section id="contact" style="border-bottom: none;">
-      <div class="container">
-        <h2 class="section-title">Book Your Free Intro Session</h2>
-        <p class="section-subtitle">
-          Fill out the quick form below to open a pre-filled email, or reach out directly at <strong>matt@larochedrums.com</strong> (update with your preferred email).
-        </p>
-
-        <div class="contact-box">
-          <form id="lessonForm">
-            <div class="form-grid">
-              <div class="form-group">
-                <label for="name">Your Name (or Parent's Name)</label>
-                <input type="text" id="name" required placeholder="Alex Smith" />
-              </div>
-              <div class="form-group">
-                <label for="student">Student Age / Experience</label>
-                <input type="text" id="student" required placeholder="e.g., 12 yrs old, brand new" />
-              </div>
-            </div>
-
-            <div class="form-grid">
-              <div class="form-group">
-                <label for="length">Preferred Lesson Length</label>
-                <select id="length">
-                  <option value="Free 20-Min Intro">Free 20-Min Intro First</option>
-                  <option value="30 Mins ($25)">30 Minutes ($25)</option>
-                  <option value="45 Mins ($35)">45 Minutes ($35)</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="location">Preferred Location</label>
-                <select id="location">
-                  <option value="Plantsville Home Studio">Plantsville Home Studio</option>
-                  <option value="My Home (Southington/Plainville)">At My Home (Southington / Plainville)</option>
-                  <option value="Either works">Either Works</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="notes">Favorite Bands / Weeknight Availability</label>
-              <textarea id="notes" rows="3" placeholder="Let me know which weeknights after 4:30 PM work best and if the student already has sticks or a kit!"></textarea>
-            </div>
-
-            <button type="submit" class="btn btn-primary">Send Lesson Inquiry</button>
-          </form>
+        <div class="detail-row">
+          <div class="detail-label">Where &amp; When</div>
+          <div class="detail-text">
+            Weeknights after 4:30 PM at my <strong>Plantsville home studio</strong> or at your home in Southington, Plantsville, or Plainville. Parents are always welcome to sit in.
+          </div>
         </div>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <footer>
-    <div class="container">
-      <p>© 2026 LaRoche Drums • Matt LaRoche • Plantsville, CT</p>
-    </div>
-  </footer>
+      <section class="cta-area">
+        <h2>Want to grab a spot or set up a free intro?</h2>
+        <a href="mailto:mjlaroche12@gmail.com?subject=Drum%20Lessons%20-%20LaRoche%20Drums" class="btn">
+          Email Matt to Book →
+        </a>
+        <div class="email-note">Or write directly to: mjlaroche12@gmail.com</div>
+      </section>
+    </main>
 
-  <script>
-    // Replace YOUR_EMAIL_HERE with your actual email address
-    const YOUR_EMAIL = "YOUR_EMAIL_HERE@gmail.com";
+    <footer>
+      LaRoche Drums • Matt LaRoche • Plantsville, Connecticut
+    </footer>
+  </div>
 
-    document.getElementById("lessonForm").addEventListener("submit", function (e) {
-      e.preventDefault();
-      const name = document.getElementById("name").value.trim();
-      const student = document.getElementById("student").value.trim();
-      const length = document.getElementById("length").value;
-      const location = document.getElementById("location").value;
-      const notes = document.getElementById("notes").value.trim();
-
-      const subject = encodeURIComponent(`Drum Lesson Inquiry - ${name}`);
-      const body = encodeURIComponent(
-        `Hi Matt,\n\nI'm interested in drum lessons with LaRoche Drums!\n\n` +
-        `Name: ${name}\n` +
-        `Student Info: ${student}\n` +
-        `Lesson Option: ${length}\n` +
-        `Location Preference: ${location}\n` +
-        `Availability & Notes: ${notes || "N/A"}\n`
-      );
-
-      window.location.href = `mailto:${YOUR_EMAIL}?subject=${subject}&body=${body}`;
-    });
-  </script>
 </body>
 </html>
